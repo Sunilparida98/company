@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nexora — Next-gen AI-powered software solutions. We build scalable, intelligent products for modern businesses." />
+  <meta name="keywords" content="AI, SaaS, startup, software development, cloud, innovation" />
+  <meta name="author" content="Nexora" />
+  <title>Nexora — AI-Powered Software Solutions</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Phosphor Icons (lightweight icon set) -->
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/fill/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/bold/style.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ============ MOBILE OVERLAY ============ -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">N</span>
+        Nexora
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-primary btn-glow nav-cta">Get Started</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="home">
+    <!-- Animated background -->
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <canvas id="particles-canvas"></canvas>
+
+    <div class="container">
+      <!-- Left Content -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          Now Accepting New Projects
+        </div>
+
+        <h1 class="hero-title">
+          Building the Future<br />of Digital
+          <span class="typing-text">Innovation<span class="cursor"></span></span>
+        </h1>
+
+        <p class="hero-description">
+          We craft intelligent, scalable software products that help ambitious companies 
+          transform their vision into market-defining solutions.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary btn-glow">
+            Start a Project <i class="ph ph-arrow-right"></i>
+          </a>
+          <a href="#projects" class="btn btn-secondary">
+            <i class="ph ph-play-circle"></i> View Our Work
+          </a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-avatars">
+            <div class="avatar">JK</div>
+            <div class="avatar">ML</div>
+            <div class="avatar">AS</div>
+            <div class="avatar">+5</div>
+          </div>
+          <div class="trust-text">
+            <strong>50+ companies</strong> trust Nexora
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Visual -->
+      <div class="hero-visual">
+        <div class="dashboard-mockup">
+          <div class="mockup-main">
+            <div class="mockup-header">
+              <span class="mockup-dot"></span>
+              <span class="mockup-dot"></span>
+              <span class="mockup-dot"></span>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-chart">
+                <div class="chart-title">Revenue Growth</div>
+                <div class="chart-value">$2.4M</div>
+                <div class="chart-bars">
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                  <div class="chart-bar"></div>
+                </div>
+              </div>
+              <div class="mockup-stat">
+                <div class="stat-label">Active Users</div>
+                <div class="stat-value">12.8K</div>
+                <div class="stat-change">↑ 24% this month</div>
+              </div>
+              <div class="mockup-stat">
+                <div class="stat-label">Conversion</div>
+                <div class="stat-value">4.6%</div>
+                <div class="stat-change">↑ 12% this week</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating cards -->
+          <div class="floating-card floating-card-1">
+            <div class="float-icon">⚡</div>
+            <div class="float-label">Performance</div>
+            <div class="float-value">99.9% uptime</div>
+          </div>
+          <div class="floating-card floating-card-2">
+            <div class="float-icon">🛡️</div>
+            <div class="float-label">Security</div>
+            <div class="float-value">SOC 2 Certified</div>
+          </div>
+          <div class="floating-card floating-card-3">
+            <div class="float-icon">🚀</div>
+            <div class="float-label">Deployment</div>
+            <div class="float-value">3x Faster</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"></div>
+      <span class="scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============ TRUSTED COMPANIES ============ -->
+  <section class="trusted">
+    <div class="container">
+      <div class="trusted-title">Trusted by innovative companies worldwide</div>
+    </div>
+    <div class="logo-marquee">
+      <div class="logo-track">
+        <div class="logo-item"><i class="ph-bold ph-stripe-logo"></i> Stripe</div>
+        <div class="logo-item"><i class="ph-bold ph-slack-logo"></i> Slack</div>
+        <div class="logo-item"><i class="ph-bold ph-figma-logo"></i> Figma</div>
+        <div class="logo-item"><i class="ph-bold ph-notion-logo"></i> Notion</div>
+        <div class="logo-item"><i class="ph-bold ph-spotify-logo"></i> Spotify</div>
+        <div class="logo-item"><i class="ph-bold ph-dribbble-logo"></i> Dribbble</div>
+        <div class="logo-item"><i class="ph-bold ph-twitch-logo"></i> Twitch</div>
+        <div class="logo-item"><i class="ph-bold ph-discord-logo"></i> Discord</div>
+        <!-- Duplicated for seamless loop -->
+        <div class="logo-item"><i class="ph-bold ph-stripe-logo"></i> Stripe</div>
+        <div class="logo-item"><i class="ph-bold ph-slack-logo"></i> Slack</div>
+        <div class="logo-item"><i class="ph-bold ph-figma-logo"></i> Figma</div>
+        <div class="logo-item"><i class="ph-bold ph-notion-logo"></i> Notion</div>
+        <div class="logo-item"><i class="ph-bold ph-spotify-logo"></i> Spotify</div>
+        <div class="logo-item"><i class="ph-bold ph-dribbble-logo"></i> Dribbble</div>
+        <div class="logo-item"><i class="ph-bold ph-twitch-logo"></i> Twitch</div>
+        <div class="logo-item"><i class="ph-bold ph-discord-logo"></i> Discord</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services section-padding" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="ph ph-sparkle"></i> What We Do</span>
+        <h2 class="section-title">Services That Drive <span class="gradient-text">Growth</span></h2>
+        <p class="section-subtitle">
+          We deliver end-to-end technology solutions tailored to help your business 
+          scale faster and smarter.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon"><i class="ph ph-browser"></i></div>
+          <h3>Web Development</h3>
+          <p>High-performance web applications built with modern architectures, optimized for speed and scalability.</p>
+          <a href="#contact" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <!-- Card 2 -->
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon"><i class="ph ph-device-mobile"></i></div>
+          <h3>Mobile App Development</h3>
+          <p>Native and cross-platform mobile apps designed for seamless user experiences on any device.</p>
+          <a href="#contact" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <!-- Card 3 -->
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-icon"><i class="ph ph-brain"></i></div>
+          <h3>AI Solutions</h3>
+          <p>Intelligent machine learning models and AI integrations that automate and enhance your workflows.</p>
+          <a href="#contact" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <!-- Card 4 -->
+        <div class="service-card reveal reveal-delay-4">
+          <div class="service-icon"><i class="ph ph-cloud"></i></div>
+          <h3>Cloud Services</h3>
+          <p>Robust cloud infrastructure, migration, and management on AWS, GCP, and Azure.</p>
+          <a href="#contact" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <!-- Card 5 -->
+        <div class="service-card reveal reveal-delay-5">
+          <div class="service-icon"><i class="ph ph-pen-nib"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>Research-driven design systems and user interfaces that captivate users and drive conversions.</p>
+          <a href="#contact" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <!-- Card 6 -->
+        <div class="service-card reveal reveal-delay-6">
+          <div class="service-icon"><i class="ph ph-git-branch"></i></div>
+          <h3>DevOps</h3>
+          <p>Continuous integration, deployment pipelines, and infrastructure automation for reliable releases.</p>
+          <a href="#contact" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section-padding" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Visual -->
+        <div class="about-visual reveal">
+          <div class="about-image-wrapper">
+            <div class="about-pattern"></div>
+            <div class="about-illustration">⚙️</div>
+          </div>
+          <div class="about-float-card afc-1">
+            <div class="afc-label">Team Size</div>
+            <div class="afc-value">40+ Engineers</div>
+          </div>
+          <div class="about-float-card afc-2">
+            <div class="afc-label">Founded</div>
+            <div class="afc-value">2020</div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content reveal reveal-delay-2">
+          <span class="section-badge"><i class="ph ph-buildings"></i> About Nexora</span>
+          <h2 class="section-title">We Build Software<br />That <span class="gradient-text">Matters</span></h2>
+          <p class="about-text">
+            Nexora was born from a simple belief: technology should empower businesses, 
+            not complicate them. Since 2020, we've helped over 50 companies transform 
+            their digital presence with cutting-edge solutions that deliver real results.
+          </p>
+          <p class="about-text">
+            Our team of 40+ skilled engineers, designers, and strategists work across 
+            industries — from fintech to healthcare — building software that scales with 
+            your ambition.
+          </p>
+
+          <div class="about-features">
+            <div class="about-feature"><i class="ph-fill ph-check-circle"></i> Agile Methodology</div>
+            <div class="about-feature"><i class="ph-fill ph-check-circle"></i> 24/7 Dedicated Support</div>
+            <div class="about-feature"><i class="ph-fill ph-check-circle"></i> SOC 2 Compliant</div>
+            <div class="about-feature"><i class="ph-fill ph-check-circle"></i> 99.9% Uptime SLA</div>
+          </div>
+
+          <div class="about-stats">
+            <div class="about-stat-item">
+              <div class="about-stat-number gradient-text">5+</div>
+              <div class="about-stat-label">Years</div>
+            </div>
+            <div class="about-stat-item">
+              <div class="about-stat-number gradient-text">50+</div>
+              <div class="about-stat-label">Clients</div>
+            </div>
+            <div class="about-stat-item">
+              <div class="about-stat-number gradient-text">100+</div>
+              <div class="about-stat-label">Projects</div>
+            </div>
+            <div class="about-stat-item">
+              <div class="about-stat-number gradient-text">98%</div>
+              <div class="about-stat-label">Satisfaction</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECH STACK ============ -->
+  <section class="tech-stack section-padding" id="tech">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="ph ph-code"></i> Tech Stack</span>
+        <h2 class="section-title">Technologies We <span class="gradient-text">Master</span></h2>
+        <p class="section-subtitle">
+          Our team leverages best-in-class technologies to deliver robust and performant solutions.
+        </p>
+      </div>
+    </div>
+
+    <!-- Row 1 -->
+    <div class="tech-marquee-wrapper reveal">
+      <div class="tech-marquee">
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(227,79,38,0.15);color:#e34f26;">H5</div><span class="tech-name">HTML5</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(38,77,228,0.15);color:#264de4;">C3</div><span class="tech-name">CSS3</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(240,219,79,0.15);color:#f0db4f;">JS</div><span class="tech-name">JavaScript</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(97,218,251,0.15);color:#61dafb;">⚛</div><span class="tech-name">React</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(68,168,73,0.15);color:#44a849;">N</div><span class="tech-name">Node.js</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(255,153,0,0.15);color:#ff9900;">☁</div><span class="tech-name">AWS</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(36,150,237,0.15);color:#2496ed;">🐳</div><span class="tech-name">Docker</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(77,179,61,0.15);color:#4db33d;">M</div><span class="tech-name">MongoDB</span></div>
+        <!-- Duplicate -->
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(227,79,38,0.15);color:#e34f26;">H5</div><span class="tech-name">HTML5</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(38,77,228,0.15);color:#264de4;">C3</div><span class="tech-name">CSS3</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(240,219,79,0.15);color:#f0db4f;">JS</div><span class="tech-name">JavaScript</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(97,218,251,0.15);color:#61dafb;">⚛</div><span class="tech-name">React</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(68,168,73,0.15);color:#44a849;">N</div><span class="tech-name">Node.js</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(255,153,0,0.15);color:#ff9900;">☁</div><span class="tech-name">AWS</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(36,150,237,0.15);color:#2496ed;">🐳</div><span class="tech-name">Docker</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(77,179,61,0.15);color:#4db33d;">M</div><span class="tech-name">MongoDB</span></div>
+      </div>
+    </div>
+
+    <!-- Row 2 (reverse direction) -->
+    <div class="tech-marquee-wrapper reveal reveal-delay-2">
+      <div class="tech-marquee reverse">
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(49,120,198,0.15);color:#3178c6;">TS</div><span class="tech-name">TypeScript</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(255,255,255,0.1);color:#fff;">▲</div><span class="tech-name">Next.js</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(54,151,211,0.15);color:#3693d3;">PG</div><span class="tech-name">PostgreSQL</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(220,38,38,0.12);color:#dc2626;">R</div><span class="tech-name">Redis</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(50,108,229,0.15);color:#326ce5;">K8</div><span class="tech-name">Kubernetes</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(56,189,248,0.15);color:#38bdf8;">TW</div><span class="tech-name">Tailwind</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(79,70,229,0.15);color:#4f46e5;">Py</div><span class="tech-name">Python</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(255,61,0,0.12);color:#ff3d00;">🔥</div><span class="tech-name">Firebase</span></div>
+        <!-- Duplicate -->
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(49,120,198,0.15);color:#3178c6;">TS</div><span class="tech-name">TypeScript</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(255,255,255,0.1);color:#fff;">▲</div><span class="tech-name">Next.js</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(54,151,211,0.15);color:#3693d3;">PG</div><span class="tech-name">PostgreSQL</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(220,38,38,0.12);color:#dc2626;">R</div><span class="tech-name">Redis</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(50,108,229,0.15);color:#326ce5;">K8</div><span class="tech-name">Kubernetes</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(56,189,248,0.15);color:#38bdf8;">TW</div><span class="tech-name">Tailwind</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(79,70,229,0.15);color:#4f46e5;">Py</div><span class="tech-name">Python</span></div>
+        <div class="tech-item"><div class="tech-icon" style="background:rgba(255,61,0,0.12);color:#ff3d00;">🔥</div><span class="tech-name">Firebase</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section class="portfolio section-padding" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="ph ph-briefcase"></i> Our Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">
+          A curated selection of our most impactful work across industries.
+        </p>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- Featured Card -->
+        <div class="portfolio-card featured reveal reveal-delay-1">
+          <div class="portfolio-thumbnail">
+            <div class="portfolio-thumbnail-bg" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); width:100%; height:100%;"></div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">AI/ML</span>
+              <span class="portfolio-tag">SaaS</span>
+              <span class="portfolio-tag">Fintech</span>
+            </div>
+            <h3>FinanceAI Dashboard</h3>
+            <p>AI-powered financial analytics platform processing $2B+ in transactions. Real-time insights with predictive modeling.</p>
+            <div class="portfolio-links">
+              <a href="#" class="portfolio-link primary-link"><i class="ph ph-arrow-square-out"></i> Live Preview</a>
+              <a href="#" class="portfolio-link secondary-link"><i class="ph ph-github-logo"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="portfolio-card reveal reveal-delay-2">
+          <div class="portfolio-thumbnail">
+            <div class="portfolio-thumbnail-bg" style="background: linear-gradient(135deg, #2d1b69 0%, #11998e 100%); width:100%; height:100%;"></div>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-links">
+              <a href="#" class="portfolio-link primary-link"><i class="ph ph-arrow-square-out"></i> Preview</a>
+              <a href="#" class="portfolio-link secondary-link"><i class="ph ph-github-logo"></i> Code</a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">React</span>
+              <span class="portfolio-tag">Node.js</span>
+            </div>
+            <h3>HealthHub Platform</h3>
+            <p>Telemedicine platform connecting 10K+ patients with healthcare providers.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="portfolio-card reveal reveal-delay-3">
+          <div class="portfolio-thumbnail">
+            <div class="portfolio-thumbnail-bg" style="background: linear-gradient(135deg, #0c0c0c 0%, #434343 100%); width:100%; height:100%;"></div>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-links">
+              <a href="#" class="portfolio-link primary-link"><i class="ph ph-arrow-square-out"></i> Preview</a>
+              <a href="#" class="portfolio-link secondary-link"><i class="ph ph-github-logo"></i> Code</a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">Mobile</span>
+              <span class="portfolio-tag">Flutter</span>
+            </div>
+            <h3>LogiTrack App</h3>
+            <p>Real-time fleet management app used by 200+ logistics companies.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="portfolio-card reveal reveal-delay-4">
+          <div class="portfolio-thumbnail">
+            <div class="portfolio-thumbnail-bg" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); width:100%; height:100%;"></div>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-links">
+              <a href="#" class="portfolio-link primary-link"><i class="ph ph-arrow-square-out"></i> Preview</a>
+              <a href="#" class="portfolio-link secondary-link"><i class="ph ph-github-logo"></i> Code</a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">E-commerce</span>
+              <span class="portfolio-tag">AWS</span>
+            </div>
+            <h3>ShopNova</h3>
+            <p>Headless e-commerce engine supporting 1M+ products and 50K daily orders.</p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="portfolio-card reveal reveal-delay-5">
+          <div class="portfolio-thumbnail">
+            <div class="portfolio-thumbnail-bg" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); width:100%; height:100%;"></div>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-links">
+              <a href="#" class="portfolio-link primary-link"><i class="ph ph-arrow-square-out"></i> Preview</a>
+              <a href="#" class="portfolio-link secondary-link"><i class="ph ph-github-logo"></i> Code</a>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">UI/UX</span>
+              <span class="portfolio-tag">Design System</span>
+            </div>
+            <h3>Pulse Design System</h3>
+            <p>Enterprise-grade component library with 120+ accessible components.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats section-padding" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <div class="stat-number gradient-text"><span data-count="100">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-description">Projects Delivered</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-1">
+          <div class="stat-number gradient-text"><span data-count="50">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-description">Happy Clients</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-2">
+          <div class="stat-number gradient-text"><span data-count="5">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-description">Years Experience</div>
+        </div>
+        <div class="stat-card reveal reveal-delay-3">
+          <div class="stat-number gradient-text"><span data-count="24">0</span><span class="stat-suffix">/7</span></div>
+          <div class="stat-description">Dedicated Support</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS TIMELINE ============ -->
+  <section class="process section-padding" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="ph ph-path"></i> How We Work</span>
+        <h2 class="section-title">Our Development <span class="gradient-text">Process</span></h2>
+        <p class="section-subtitle">
+          A proven, transparent workflow that takes your idea from concept to a market-ready product.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal reveal-delay-1">
+          <div class="timeline-dot">🔍</div>
+          <span class="timeline-step">Step 01</span>
+          <h3>Discovery</h3>
+          <p>Deep-dive into your business, audience, and goals to define the perfect strategy.</p>
+        </div>
+        <div class="timeline-item reveal reveal-delay-2">
+          <div class="timeline-dot">📋</div>
+          <span class="timeline-step">Step 02</span>
+          <h3>Planning</h3>
+          <p>Architecture design, sprint planning, and technical roadmap definition.</p>
+        </div>
+        <div class="timeline-item reveal reveal-delay-3">
+          <div class="timeline-dot">🎨</div>
+          <span class="timeline-step">Step 03</span>
+          <h3>Design</h3>
+          <p>Wireframes, prototypes, and pixel-perfect UI/UX crafted for your users.</p>
+        </div>
+        <div class="timeline-item reveal reveal-delay-4">
+          <div class="timeline-dot">💻</div>
+          <span class="timeline-step">Step 04</span>
+          <h3>Development</h3>
+          <p>Agile sprints with clean code, CI/CD pipelines, and regular demos.</p>
+        </div>
+        <div class="timeline-item reveal reveal-delay-5">
+          <div class="timeline-dot">🧪</div>
+          <span class="timeline-step">Step 05</span>
+          <h3>Testing</h3>
+          <p>Comprehensive QA, performance benchmarks, and security audits.</p>
+        </div>
+        <div class="timeline-item reveal reveal-delay-6">
+          <div class="timeline-dot">🚀</div>
+          <span class="timeline-step">Step 06</span>
+          <h3>Launch</h3>
+          <p>Seamless deployment, monitoring setup, and post-launch optimization.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials section-padding" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="ph ph-chat-dots"></i> Testimonials</span>
+        <h2 class="section-title">What Our Clients <span class="gradient-text">Say</span></h2>
+        <p class="section-subtitle">
+          Don't take our word for it — hear from the teams we've helped succeed.
+        </p>
+      </div>
+
+      <div class="testimonials-slider reveal">
+        <div class="testimonials-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "Nexora transformed our entire digital infrastructure. Their team delivered a platform that 
+                handles 10x our previous traffic with zero downtime. Absolutely world-class work."
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" style="background:var(--gradient-primary);">JK</div>
+                <div class="testimonial-meta">
+                  <h4>James Kirkland</h4>
+                  <span>CTO, FinVault</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "The AI recommendation engine Nexora built increased our conversion rate by 340%. 
+                They don't just write code — they understand business outcomes."
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" style="background:linear-gradient(135deg,#06b6d4,#3b82f6);">ML</div>
+                <div class="testimonial-meta">
+                  <h4>Maya Larsen</h4>
+                  <span>CEO, ShopNova</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "From day one, Nexora felt like an extension of our team. Their design and development 
+                quality is on par with what you'd expect from a Silicon Valley agency."
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" style="background:linear-gradient(135deg,#22c55e,#15803d);">AS</div>
+                <div class="testimonial-meta">
+                  <h4>Arjun Sharma</h4>
+                  <span>Founder, HealthHub</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="testimonials-controls">
+          <button class="testimonial-btn testimonial-prev" aria-label="Previous testimonial"><i class="ph ph-arrow-left"></i></button>
+          <button class="testimonial-btn testimonial-next" aria-label="Next testimonial"><i class="ph ph-arrow-right"></i></button>
+        </div>
+        <div class="testimonials-dots">
+          <button class="testimonial-dot active" aria-label="Go to slide 1"></button>
+          <button class="testimonial-dot" aria-label="Go to slide 2"></button>
+          <button class="testimonial-dot" aria-label="Go to slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq section-padding" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="ph ph-question"></i> FAQ</span>
+        <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        <p class="section-subtitle">
+          Everything you need to know about working with Nexora.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal reveal-delay-1">
+          <button class="faq-question">
+            What industries do you specialize in?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We work across fintech, healthcare, e-commerce, logistics, and SaaS. Our team adapts quickly 
+              to domain-specific requirements and compliance standards, ensuring your product meets industry 
+              best practices from day one.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-2">
+          <button class="faq-question">
+            How long does a typical project take?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Project timelines depend on scope and complexity. An MVP typically takes 8-12 weeks, while 
+              enterprise platforms may take 4-6 months. We provide detailed timelines during our discovery 
+              phase so there are no surprises.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-3">
+          <button class="faq-question">
+            Do you offer post-launch support?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Absolutely. We offer flexible support and maintenance plans including 24/7 monitoring, 
+              performance optimization, security patching, and feature updates. Your success doesn't 
+              end at launch — it's where it begins.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-4">
+          <button class="faq-question">
+            What is your pricing model?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We offer both fixed-price and time-and-materials models. For well-defined projects, fixed-price 
+              works great. For evolving products, our agile retainer model provides maximum flexibility. 
+              We'll recommend the best fit during our discovery call.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-5">
+          <button class="faq-question">
+            Can I hire dedicated developers from your team?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes! Our team augmentation model lets you embed our engineers directly into your workflow. 
+              They work your hours, attend your standups, and operate as a seamless extension of your 
+              in-house team.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section-padding" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge"><i class="ph ph-envelope"></i> Get In Touch</span>
+        <h2 class="section-title">Let's Build Something <span class="gradient-text">Amazing</span></h2>
+        <p class="section-subtitle">
+          Ready to start your next project? Drop us a message and we'll get back to you within 24 hours.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left — Info -->
+        <div class="contact-info reveal">
+          <h3>Let's talk about your project</h3>
+          <p>Whether you have a rough idea or a detailed specification, our team is ready to help you bring it to life.</p>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="ph ph-map-pin"></i></div>
+              <div class="contact-detail-text">
+                <h4>Office</h4>
+                <p>123 Innovation Blvd, San Francisco, CA 94107</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="ph ph-envelope-simple"></i></div>
+              <div class="contact-detail-text">
+                <h4>Email</h4>
+                <p>hello@nexora.dev</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="ph ph-phone"></i></div>
+              <div class="contact-detail-text">
+                <h4>Phone</h4>
+                <p>+1 (415) 555-0199</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+            <a href="#" class="social-link" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+          </div>
+        </div>
+
+        <!-- Right — Form -->
+        <div class="contact-form-wrapper reveal reveal-delay-2">
+          <form id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="name">Full Name</label>
+                <input type="text" id="name" class="form-input" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input type="email" id="email" class="form-input" placeholder="john@company.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="company">Company</label>
+              <input type="text" id="company" class="form-input" placeholder="Acme Inc." />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Message</label>
+              <textarea id="message" class="form-input" placeholder="Tell us about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-glow form-submit">
+              Send Message <i class="ph ph-paper-plane-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <span class="logo-icon">N</span>
+            Nexora
+          </a>
+          <p>
+            Building the future of digital innovation. We craft intelligent software 
+            that helps businesses scale without limits.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+            <a href="#" class="social-link" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+          </div>
+        </div>
+
+        <!-- Column: Company -->
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column: Services -->
+        <div class="footer-column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Mobile Apps</a></li>
+            <li><a href="#">AI Solutions</a></li>
+            <li><a href="#">Cloud & DevOps</a></li>
+          </ul>
+        </div>
+
+        <!-- Column: Resources -->
+        <div class="footer-column">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Case Studies</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Documentation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-copyright">&copy; 2026 Nexora. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
